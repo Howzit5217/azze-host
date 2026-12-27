@@ -2,7 +2,7 @@
 
 Downloads for **Azzé** on Windows, Chromebook and Linux: the full app on your computer, hosting your music for your phone, tablet and watch.
 
-**Download page:** https://howzit5217.github.io/azze-host/
+**Download page:** https://howzitstudio.com/apps/azze/#computers
 
 | | |
 |---|---|
